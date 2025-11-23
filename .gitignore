@@ -1,0 +1,55 @@
+node_modules/
+venv/
+.idea/
+__pycache__/
+*.log
+.env
+
+# Flutter/Dart/Pub
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+flutter_*.png
+
+# Android
+/android/.gradle/
+/android/app/debug/
+/android/app/profile/
+/android/app/build/
+/android/local.properties
+/android/.idea/
+/android/captures/
+/android/.externalNativeBuild/
+
+# iOS
+/ios/Flutter/Flutter.podspec
+/ios/Flutter/Generated.xcconfig
+/ios/Pods/
+/ios/Runner.xcworkspace/
+/ios/Flutter/App.framework
+/ios/Flutter/Flutter.framework
+/ios/Flutter/Flutter.podspec
+/ios/Flutter/engine/Flutter.framework
+/ios/ServiceDefinitions.json
+/ios/Flutter/FlutterPluginRegistrant/
+
+# VS Code
+.vscode/
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Misc
+*.swp
